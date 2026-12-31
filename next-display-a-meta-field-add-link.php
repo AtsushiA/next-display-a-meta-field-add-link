@@ -9,6 +9,7 @@
  * Text Domain: next-display-a-meta-field-add-link
  * Requires at least: 5.9
  * Requires PHP: 7.4
+ * Requires Plugins: display-a-meta-field-as-block
  */
 
 // Exit if accessed directly.

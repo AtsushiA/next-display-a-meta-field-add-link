@@ -71,6 +71,10 @@ next-display-a-meta-field-add-link/
 
 ## 変更履歴
 
+### 1.1.1
+- プラグインヘッダーに `Requires Plugins: display-a-meta-field-as-block` を追加（WordPress 6.5 以降の依存関係宣言）
+- GitHub Actions の CI を追加（PHP 構文チェック・有効化テスト・Plugin Check）
+
 ### 1.1.0
 - 依存プラグイン（Meta Field Block）のチェックを追加
   - 有効化時: Meta Field Block が無効なら有効化をキャンセル

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: NExT Meta Field Block add Link
  * Description: Meta Field Block（display-a-meta-field-as-block）のURLフィールドに、リンク付与と新しいタブで開くオプションを追加します。
- * Version:     1.1.0
+ * Version:     1.1.1
  * Author:      NExT-Season
  * Author URI:	 https://next-season.net
  * License:     GPL-2.0-or-later
@@ -15,7 +15,7 @@
 // Exit if accessed directly.
 defined( 'ABSPATH' ) || exit;
 
-define( 'NDMFAL_VERSION', '1.1.0' );
+define( 'NDMFAL_VERSION', '1.1.1' );
 define( 'NDMFAL_DEPENDENCY', 'display-a-meta-field-as-block/meta-field-block.php' );
 
 // ---------------------------------------------------------------------------
